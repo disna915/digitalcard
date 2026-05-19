@@ -1,0 +1,70 @@
+name: digital_signature
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  connectivity_plus: ^6.1.3
+  get: 4.7.2
+  flutter_secure_storage: ^9.2.2
+  lottie: ^3.1.2
+  logger: ^2.5.0
+  http_client: ^1.5.3
+  shimmer: ^3.0.0
+  shared_preferences: ^2.2.3
+  flutter_easyloading: ^3.0.5
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  webview_flutter: ^4.5.0
+  file_picker: ^6.0.0
+  excel: ^2.1.0
+  path_provider: ^2.1.2
+  image_picker: ^1.0.4
+  flutter_contacts: ^1.1.9
+  url_launcher: ^6.2.6
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
+
+  assets:
+   - assets/images/
+   - assets/card_template.html
+#  fonts:
+#     - family: Poppins
+#       fonts:
+#         - asset: fonts/Poppins Regular 400.ttf/
+#         - asset: fonts/Poppins Thin 250.ttf/
+#         - asset: fonts/Poppins SemiBold 600.ttf/
+#           style: italic
+
+
+
+
+

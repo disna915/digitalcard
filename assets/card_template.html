@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+          margin: 0;
+          padding: 0px;
+          background: {{bgColor}};
+          font-family: {{fontFamily}};
+        }
+
+        .card {
+          max-width: 360px;
+          margin: auto;
+          padding: 22px;
+          border-radius: {{borderRadius}}px;
+          background: linear-gradient(145deg, {{cardColor}}, #ffffff);
+          box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+          color: {{textColor}};
+        }
+
+        .header {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+        }
+
+        .avatar {
+          width: 70px;
+          height: 70px;
+          border-radius: 50%;
+          border: 3px solid rgba(255,255,255,0.7);
+          object-fit: cover;
+        }
+
+        .name {
+          font-size: {{nameSize}}px;
+          font-weight: 700;
+          line-height: 1.2;
+        }
+
+        .role {
+          font-size: 14px;
+          opacity: 0.7;
+        }
+
+        .divider {
+          height: 1px;
+          background: rgba(0,0,0,0.08);
+          margin: 16px 0;
+        }
+
+        .info {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        .row {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 14px;
+        }
+
+        .icon {
+          width: 30px;
+          height: 30px;
+          background: rgba(0,0,0,0.06);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="card">
+
+    <div class="header">
+        <img src="{{profileImage}}" class="avatar">
+        <div>
+            <div class="name">{{name}}</div>
+            <div class="role">{{designation}}</div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="info">
+        <div class="row">
+            <div class="icon">📞</div>
+            <div>{{phone}}</div>
+        </div>
+        <div class="row">
+            <div class="icon">✉️</div>
+            <div>{{email}}</div>
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
